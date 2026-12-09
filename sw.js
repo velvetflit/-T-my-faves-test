@@ -1,4 +1,4 @@
-const CACHE='my-faves-shell-'+self.registration.scope+'-v3-5-58';
+const CACHE='my-faves-shell-'+self.registration.scope+'-v3-5-59';
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
